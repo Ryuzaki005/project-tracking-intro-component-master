@@ -171,6 +171,19 @@ h1,
 /* ============================
    Hero — Mobile
    ============================ */
+
+     .hero::before {
+    content: '';
+    position: absolute;
+    top: -80%;
+    right: -5%;
+    width: 60%;
+    height: 120%;
+    background: var(--color-blue-100);
+    border-top-left-radius: 6.25rem;
+    border-bottom-left-radius: 6.25rem;
+    z-index: -1;
+  }
 .hero {
   padding-block: var(--space-4) var(--space-8);
   position: relative;
@@ -343,7 +356,7 @@ h1,
   .hero::before {
     content: '';
     position: absolute;
-    top: -65%;
+    top: -75%;
     right: -5%;
     width: 60%;
     height: 120%;
