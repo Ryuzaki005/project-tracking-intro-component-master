@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Frontend Mentor | Project tracking intro component</title>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#" class="logo">
+        <img src="images/logo.svg" alt="Project tracking">
+      </a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <img src="images/icon-hamburger.svg" alt="" class="icon-open">
+        <img src="images/icon-close.svg" alt="" class="icon-close" hidden>
+      </button>
+
+      <nav id="primary-nav" class="nav">
+        <ul>
+          <li><a href="#">Product</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li class="nav__login"><a href="#">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+
+        <div class="hero__content">
+          <p class="hero__eyebrow"><span class="badge">New</span><span class="Monograph" >Monograph Dashboard</span></p>
+          <h1 class="hero__title">Powerful insights<br>into your team</h1>
+          <p class="hero__desc">Project planning and time tracking for agile teams</p>
+          <div class="hero__cta">
+            <button class="btn btn--primary">Schedule a demo</button>
+            <a href="#" class="btn btn--ghost">to see a live preview</a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <img src="images/illustration-devices.svg" alt="">
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Gineston DJIHINTO</a>.
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
